@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 
@@ -14,7 +13,7 @@ const Header = () => {
   return (
     <header className="sticky top-0 z-50 flex items-center justify-between bg-background px-[5%] py-4 shadow-md">
       <Link href="/" className="flex items-center">
-        <Image
+        <img
           src="/16.png"
           alt="Logo"
           width={150}

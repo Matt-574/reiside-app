@@ -5,7 +5,6 @@ import { Linkedin, Instagram, Facebook } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
-import Image from 'next/image';
 
 const Footer = () => {
   const socialLinks = [
@@ -38,7 +37,7 @@ const Footer = () => {
 
         <div className="footer-right flex flex-col items-center justify-center text-center lg:border-l lg:border-white/10 lg:pl-20">
           <Link href="/">
-            <Image
+            <img
               src="/16.png"
               alt="Logo"
               width={200}
