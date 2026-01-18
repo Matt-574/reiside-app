@@ -4,11 +4,11 @@ import { Button } from '@/components/ui/button';
 
 const Header = () => {
   const navLinks = [
-    { href: '#', label: 'Inicio' },
-    { href: '#', label: 'Servicios' },
-    { href: '#', label: 'Sobre nosotros' },
-    { href: '#', label: 'Blog' },
-    { href: '#', label: 'Contacto' },
+    { href: '/', label: 'Inicio' },
+    { href: '/servicios', label: 'Servicios' },
+    { href: '/sobre-nosotros', label: 'Sobre nosotros' },
+    { href: '/blog', label: 'Blog' },
+    { href: '/contacto', label: 'Contacto' },
   ];
 
   return (

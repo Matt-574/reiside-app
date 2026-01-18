@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-background",
-      "description": "City skyline at dusk for the hero background.",
-      "imageUrl": "https://images.unsplash.com/photo-1502228362178-086346ac6862?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2l0eSUyMHNreWxpbmV8ZW58MHx8fHwxNzY4NzMxMjY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "city skyline"
+      "description": "Stylish modern living room for the hero background.",
+      "imageUrl": "https://images.unsplash.com/photo-1618220179428-22790b461013?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzb2ZhfGVufDB8fHx8MTc2ODc4MTE0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern interior"
     },
     {
       "id": "property-1",
@@ -29,6 +29,54 @@
       "description": "Coastal apartment in Valencia.",
       "imageUrl": "https://images.unsplash.com/photo-1766880555805-64e3a207a7a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29hc3RhbCUyMGFwYXJ0bWVudHxlbnwwfHx8fDE3Njg3NTczMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "coastal apartment"
+    },
+    {
+      "id": "about-hero",
+      "description": "Modern office interior for about us page.",
+      "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwbWVldGluZ3xlbnwwfHx8fDE3Njg4NTAwNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "team meeting"
+    },
+    {
+      "id": "team-1",
+      "description": "Portrait of a male team member.",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njg2ODk5NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "team-2",
+      "description": "Portrait of a female team member.",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2ODY1NzkwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "team-3",
+      "description": "Portrait of a male team member.",
+      "imageUrl": "https://images.unsplash.com/photo-1522556189639-b150ed9c4330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njg2ODk5NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "blog-1",
+      "description": "Keys on a blueprint.",
+      "imageUrl": "https://images.unsplash.com/photo-1572021335469-31706a17aaef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyZWFsJTIwZXN0YXRlJTIwaW52ZXN0bWVudHxlbnwwfHx8fDE3Njg4NTAzMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "real estate"
+    },
+    {
+      "id": "blog-2",
+      "description": "A house being renovated.",
+      "imageUrl": "https://images.unsplash.com/photo-1484154218962-a197022b5858?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxob3VzZSUyMHJlbm92YXRpb258ZW58MHx8fHwxNzY4ODUwMzgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "house renovation"
+    },
+    {
+      "id": "blog-3",
+      "description": "A map with pins on locations.",
+      "imageUrl": "https://images.unsplash.com/photo-1572339152427-b5d143a5b3a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsb2NhdGlvbiUyMG1hcHxlbnwwfHx8fDE3Njg4NTA0MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "location map"
+    },
+    {
+      "id": "map-placeholder",
+      "description": "A generic city map.",
+      "imageUrl": "https://images.unsplash.com/photo-1569336415962-a42945097388?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaXR5JTIwbWFwfGVufDB8fHx8MTc2ODg1MDQ3NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city map"
     }
   ]
 }
