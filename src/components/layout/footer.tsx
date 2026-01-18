@@ -37,13 +37,15 @@ const Footer = () => {
         </div>
 
         <div className="footer-right flex flex-col items-center justify-center text-center lg:border-l lg:border-white/10 lg:pl-20">
-          <Image
-            src="/16.png"
-            alt="Logo"
-            width={200}
-            height={60}
-            className="mb-6"
-          />
+          <Link href="/">
+            <Image
+              src="/16.png"
+              alt="Logo"
+              width={200}
+              height={60}
+              className="mb-6"
+            />
+          </Link>
 
           <Button asChild className="rounded-full bg-white px-6 py-5 text-xs font-bold uppercase tracking-wider text-primary transition-transform hover:scale-105 hover:shadow-2xl mt-5">
             <Link href="/login">Únete al Club</Link>

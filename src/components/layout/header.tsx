@@ -19,7 +19,6 @@ const Header = () => {
           alt="Logo"
           width={150}
           height={45}
-          priority
         />
       </Link>
       <nav className="hidden lg:block">
