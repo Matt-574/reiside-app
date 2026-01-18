@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "City skyline at dusk for the hero background.",
+      "imageUrl": "https://images.unsplash.com/photo-1502228362178-086346ac6862?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2l0eSUyMHNreWxpbmV8ZW58MHx8fHwxNzY4NzMxMjY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city skyline"
+    },
+    {
+      "id": "property-1",
+      "description": "Bright apartment in Alicante.",
+      "imageUrl": "https://images.unsplash.com/photo-1515263487990-61b07816b324?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBhcGFydG1lbnR8ZW58MHx8fHwxNzY4NzE0OTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern apartment"
+    },
+    {
+      "id": "property-2",
+      "description": "Reformed loft apartment in Madrid.",
+      "imageUrl": "https://images.unsplash.com/photo-1650160500393-4bbfa796a961?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsb2Z0JTIwYXBhcnRtZW50fGVufDB8fHx8MTc2ODc1NzMzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "loft apartment"
+    },
+    {
+      "id": "property-3",
+      "description": "Studio in Barcelona.",
+      "imageUrl": "https://images.unsplash.com/photo-1585128792103-0b591f96512e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdHVkaW8lMjBhcGFydG1lbnR8ZW58MHx8fHwxNzY4Njk2NzE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "studio apartment"
+    },
+    {
+      "id": "property-4",
+      "description": "Coastal apartment in Valencia.",
+      "imageUrl": "https://images.unsplash.com/photo-1766880555805-64e3a207a7a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29hc3RhbCUyMGFwYXJ0bWVudHxlbnwwfHx8fDE3Njg3NTczMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coastal apartment"
+    }
+  ]
 }
