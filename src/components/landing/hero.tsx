@@ -12,7 +12,7 @@ const Hero = () => {
         className="absolute left-1/2 top-1/2 -z-10 min-h-full w-auto min-w-full max-w-none -translate-x-1/2 -translate-y-1/2"
       >
         <source
-          src="https://videos.pexels.com/video-files/8449749/8449749-hd_1920_1080_25fps.mp4"
+          src="https://videos.pexels.com/video-files/8297341/8297341-hd_1920_1080_25fps.mp4"
           type="video/mp4"
         />
         Your browser does not support the video tag.
