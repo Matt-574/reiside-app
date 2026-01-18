@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
+import Image from 'next/image';
 
 const Header = () => {
   const navLinks = [
@@ -13,7 +14,7 @@ const Header = () => {
   return (
     <header className="sticky top-0 z-50 flex items-center justify-between bg-background px-[5%] py-4 shadow-md">
       <Link href="/" className="flex items-center">
-        <img
+        <Image
           src="/16.png"
           alt="Logo"
           width={150}
