@@ -38,8 +38,8 @@ const Footer = () => {
 
         <div className="footer-right flex flex-col items-center justify-center text-center lg:border-l lg:border-white/10 lg:pl-20">
           <Image
-            src="/logo.png"
-            alt="REISIDE Logo"
+            src="/16.png"
+            alt="Logo"
             width={200}
             height={60}
             className="mb-6"

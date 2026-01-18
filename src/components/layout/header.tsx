@@ -15,8 +15,8 @@ const Header = () => {
     <header className="sticky top-0 z-50 flex items-center justify-between bg-background px-[5%] py-4 shadow-md">
       <Link href="/" className="flex items-center">
         <Image
-          src="/logo.png"
-          alt="REISIDE Logo"
+          src="/16.png"
+          alt="Logo"
           width={150}
           height={45}
           priority
