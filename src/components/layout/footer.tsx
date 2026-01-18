@@ -5,6 +5,7 @@ import { Linkedin, Instagram, Facebook } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
+import Image from 'next/image';
 
 const Footer = () => {
   const socialLinks = [
@@ -36,8 +37,13 @@ const Footer = () => {
         </div>
 
         <div className="footer-right flex flex-col items-center justify-center text-center lg:border-l lg:border-white/10 lg:pl-20">
-          <div className="text-4xl font-light tracking-widest">REISIDE</div>
-          <div className="text-xs font-semibold tracking-[4px] text-gray-400 mt-1 mb-6">REFORM & INVEST</div>
+          <Image
+            src="/logo.png"
+            alt="REISIDE Logo"
+            width={200}
+            height={60}
+            className="mb-6"
+          />
 
           <Button asChild className="rounded-full bg-white px-6 py-5 text-xs font-bold uppercase tracking-wider text-primary transition-transform hover:scale-105 hover:shadow-2xl mt-5">
             <Link href="/login">Únete al Club</Link>

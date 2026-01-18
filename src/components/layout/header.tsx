@@ -1,4 +1,4 @@
-import { Layers } from 'lucide-react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 
@@ -13,9 +13,14 @@ const Header = () => {
 
   return (
     <header className="sticky top-0 z-50 flex items-center justify-between bg-background px-[5%] py-4 shadow-md">
-      <Link href="/" className="flex items-center gap-2.5 text-2xl font-extrabold tracking-tighter text-primary">
-        <Layers className="h-6 w-6 text-secondary" />
-        <span>REISIDE</span>
+      <Link href="/" className="flex items-center">
+        <Image
+          src="/logo.png"
+          alt="REISIDE Logo"
+          width={150}
+          height={45}
+          priority
+        />
       </Link>
       <nav className="hidden lg:block">
         <ul className="flex gap-8">
